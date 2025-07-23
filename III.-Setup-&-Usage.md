@@ -66,7 +66,7 @@ Payment method configurations readily available in one’s Stripe account can st
 
 ### Customizing the Checkout/Payment Page (Optional)
 
-The header of the Checkout/Payment page displays the company’s name and logo. But in the Stripe Plus Settings, these can be overridden to display a different company name and logo by setting a value for payment\_page\_company\_name and payment\_page\_company\_logo. **To allow overriding, the payment\_page\_company\_name should have a value**. The payment\_page\_company\_logo can be empty and when it’s not provided, the company name will still be overridden.
+The header of the Checkout/Payment page displays the company’s name and logo. But in the Stripe Plus Settings, these can be overridden to display a different company name and logo. **To allow overriding, the payment\_page\_company\_name should have a value**. The payment\_page\_company\_logo can be empty and when it’s not provided, the company name will still be overridden.
 
 ## Setting Up Advanced Stripe Plus Settings (Optional)
 
@@ -101,7 +101,7 @@ Sales Invoice and Orders paid through Stripe can automatically be made with a Pa
    
 #### Enabling Automation for Journal Entry
 
-Bank Deposits made by Stripe (Payouts) can automatically be accounted for via a Journal Entry as part of the Advanced Features.
+Bank Deposits made by Stripe (Payouts) can automatically be accounted for via Journal Entry as part of the Advanced Features.
 
 1. Under the ‘ERP-Stripe Accounts’ table, bind a Stripe Payout Account with an ERPNEXT account and bank account:  
    1. Select the dedicated Account for Stripe for erp\_account.  
