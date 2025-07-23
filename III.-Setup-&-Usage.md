@@ -20,6 +20,7 @@ ERPNEXT simulates online payment from customers through the Payments app. There 
 1. Create a new Payment Gateway doc.  
 2. In the pop-up, click the ‘Edit Full Form’ button to reveal all the necessary fields.  
 3. In the form, name the gateway. Select ‘Stripe Settings’ in the gateway\_settings field. Select the Stripe Settings doc you created in the gateway\_controller field.
+4. Click ‘Save’.
 
 ## Setting Up Payment Gateway Account
 
@@ -27,17 +28,18 @@ The Payment Gateway Account is used for accounting in ERPNEXT. It is used for Pa
 
 1. Create a new Payment Gateway Account doc.  
 2. In the form, select the Payment Gateway doc in the payment\_gateway field and select the Account dedicated for Stripe in the payment\_account 
-
+3. Click ‘Save’.
 ## Setting Up Basic Stripe Plus Settings
 
 When enabled, the features of Stripe Plus Settings can be applied to Payment Requests.
 
 1. Go to Stripe Plus Settings.  
 2. Click the ‘Enable Stripe Plus’ checkbox.
+3. Click ‘Save’.
 
 ## Setting Up Stripe Payment Method Configuration
 
-Payment method configurations added to one’s Stripe account prior to Stripe Plus Settings installation can still be added by importing. New payment method configurations must be added by creating a new Stripe Payment Method Configuration doc. These docs are automatically synced and added to the Stripe account.
+Payment method configurations readily available in one’s Stripe account can still be added by importing. New payment method configurations must be added by creating a new Stripe Payment Method Configuration doc. These docs are automatically synced and added to the Stripe account.
 
 ### Importing Stripe Payment Method Configuration
 
@@ -47,6 +49,7 @@ Payment method configurations added to one’s Stripe account prior to Stripe Pl
 4. Select the Configurations to import by clicking the checkbox.  
 5. Click ‘Import Configurations’.  
 6. Optional: go to a Configuration and bind a customer to it by adding a customer in the ‘Affected Customers’ table.
+7. Click ‘Save’.
 
 ### Creating a new Stripe Payment Method Configuration:
 
@@ -54,6 +57,7 @@ Payment method configurations added to one’s Stripe account prior to Stripe Pl
 2. Click the ‘Add Stripe Payment Method Configuration’ button.  
 3. In the form, select a Stripe Settings and name the configuration. Add at least one payment method.  
 4. Optional: bind a customer to it by adding a customer in the ‘Affected Customers’ table.
+5. Click ‘Save’.
 
 ## Using Stripe Plus in Payment Request
 
