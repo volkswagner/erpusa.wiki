@@ -41,7 +41,7 @@ When enabled, the features of Stripe Plus Settings can be applied to Payment Req
 
 Payment method configurations readily available in one’s Stripe account can still be added by importing. New payment method configurations must be added by creating a new Stripe Payment Method Configuration doc. These docs are automatically synced and added to the Stripe account.
 
-### Importing Stripe Payment Method Configuration
+#### Importing Stripe Payment Method Configuration
 
 1. Go to the Stripe Payment Method Configuration List.  
 2. Click the ‘Import from Stripe Account’ button. This will ask for a Stripe account to use.  
@@ -51,7 +51,7 @@ Payment method configurations readily available in one’s Stripe account can st
 6. Optional: go to a Configuration and bind a customer to it by adding a customer in the ‘Affected Customers’ table.
 7. Click ‘Save’.
 
-### Creating a new Stripe Payment Method Configuration:
+#### Creating a new Stripe Payment Method Configuration:
 
 1. Go to the Stripe Payment Method Configuration List.  
 2. Click the ‘Add Stripe Payment Method Configuration’ button.  
@@ -64,7 +64,7 @@ Payment method configurations readily available in one’s Stripe account can st
 1. Select the Payment Gateway Account for Stripe  
 2. Select a Stripe Payment Method Configuration. If the field is empty, the default configuration will be used.
 
-## Customizing the Checkout/Payment Page (Optional)
+### Customizing the Checkout/Payment Page (Optional)
 
 The header of the Checkout/Payment page displays the company’s name and logo. But in the Stripe Plus Settings, these can be overridden to display a different company name and logo by setting a value for payment\_page\_company\_name and payment\_page\_company\_logo. **To allow overriding, the payment\_page\_company\_name should have a value**. The payment\_page\_company\_logo can be empty and when it’s not provided, the company name will still be overridden.
 
@@ -72,7 +72,7 @@ The header of the Checkout/Payment page displays the company’s name and logo. 
 
 The Advanced Features allows logging, notifications and accounting automation. Logging is automatically active once Advanced Features is enabled while notifications and accounting automation requires additional settings.
 
-### Enabling Advanced Features
+#### Enabling Advanced Features
 
 1. Go to your Stripe dashboard. Navigate to the bottom bar and look for the 'Developers' menu button.  
 2. Click the button and choose 'Webhooks'. Wait until a pane appears.  
@@ -84,14 +84,14 @@ The Advanced Features allows logging, notifications and accounting automation. L
 8. Once the destination is created, look for its signing secret and copy it.  
 9. In the table below, add a row where the Stripe Settings is the account you used and the Signing Secret is the text you copied.
 
-### Enabling Email Notifications
+#### Enabling Email Notifications
 
 1. Click the ‘Turn on email notifications’ checkbox.  
 2. Change the notification\_method to ‘Realtime’ to get notified exactly when a payment is made and to ‘Daily Digest’ to get a summarized list of payments based on a schedule.  
 3. Add at least one email address in the notification\_recipient field. For multiple recipients, separate the email addresses by a comma (,).  
 4. For Daily Digest notifications, populate the Notification Schedule table. Add at least one by choosing an hour and minute precision. Add a label next to the schedule to replace the time string in the email.  
    
-### Enabling Automation for Payment Entry
+#### Enabling Automation for Payment Entry
 
 Sales Invoice and Orders paid through Stripe can automatically be made with a Payment Entry as part of the Advanced Features.
 
@@ -99,8 +99,7 @@ Sales Invoice and Orders paid through Stripe can automatically be made with a Pa
 2. Set a merchant\_fee\_account and a merchant\_fee\_cost\_center.   
 3. Based on your preference, check the ‘Autosubmit payment entry’ checkbox to have the Payment Entries submitted upon creation.  
    
-
-### Enabling Automation for Journal Entry
+#### Enabling Automation for Journal Entry
 
 Bank Deposits made by Stripe (Payouts) can automatically be accounted for via a Journal Entry as part of the Advanced Features.
 
