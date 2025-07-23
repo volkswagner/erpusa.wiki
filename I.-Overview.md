@@ -4,7 +4,7 @@ erpUSA is a Frappe app that extends the functionality of the [Payments](https://
 
 ## Stripe Plus
 
-Stripe Plus is the flagship feature of erpUSA. It upgrades the Stripe checkout offered by the Payments app by giving more payment options other than card. It also automates accounting by automatically generating a sales invoice, payment entry and journal entry for  
+Stripe Plus is the flagship feature of erpUSA. It upgrades the Stripe checkout offered by the Payments app by giving more payment options other than card. It also automates accounting by automatically generating a sales invoice, payment entry and journal entry for Stripe-powered payments.
 
 ## erpUSA vs Stripe Plus
 
@@ -15,14 +15,14 @@ The repository offers two branch types—erpUSA and Stripe Plus Only. erpUSA inc
 erpUSA has the following submodules:
 
 1. Stripe Plus  
-   1. Incorporation of payment configuration to the Stripe checkout/payment page  
-   2. Support for different payment methods in the Stripe checkout/payment page  
-   3. Setting a payment configuration for customers  
-   4. Automation of creating payment entry and journal entry based on Stripe events  
-   5. Custom use of Payment Gateway Account  
-   6. Autofill for bank account field according to account in Payment Entry/Request  
-   7. Auto Repeat customization to send payment request instead when auto-repeat is enabled for a Sales Invoice, Sales Order, Purchase Order, Purchase Invoice  
+   - Incorporation of payment configuration to the Stripe checkout/payment page  
+   - Support for different payment methods in the Stripe checkout/payment page  
+   - Assignment of a payment configuration for customers  
+   - Automation of creating payment entry and journal entry based on Stripe events  
+   - Support for custom Payment Gateway Account  
+   - Autofill for bank account field according to account in Payment Entry/Request  
+   - Auto Repeat customization to send payment request instead when auto-repeat is enabled for a Sales Invoice, Sales Order, Purchase Order, Purchase Invoice  
 2. erpUSA Accounts  
-   1. Single Payment or multiple invoices  
+   - Support for single invoice payments     
 3. Payroll Plus  
-   1. Preview for test slip with overrides
+   - Custom preview for test slip with overrides
