@@ -18,7 +18,7 @@ An ERPNext Subscription can also be made into a Stripe Subscription. This allows
 **Important**: Integrating Stripe Plus to Subscription locks the fields generate_invoice_past_due_date, submit_generated_invoice and generate_invoice_at. This ensures compatibility and error-free accounting.
 
 ##### Making ERPNext Subscription Also a Stripe Subscription
-Once the Auto Repeat is initially set up, do the following.
+Once the Subscription is initially set up, do the following.
 1. Go to the Stripe Plus section.
 1. Set a friendly_name. This will override the Subscription ID in emails and in the portal page.
 1. Check ‘Autocharge with Stripe’. This serves as the trigger to create the Subscription in [Stripe.com](http://stripe.com/).
