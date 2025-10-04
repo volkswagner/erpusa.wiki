@@ -13,7 +13,7 @@ erpUSA requires the Stripe SDK and the ERPNEXT and Payments apps to run.
    2. ```python setup.py install```
       
 
-## Installing erpUSa
+## Installing erpUSA
 
 Run the following commands in the bench console to install the whole erpUSa:
 
