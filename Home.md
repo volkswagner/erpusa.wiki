@@ -59,4 +59,4 @@ Setting up Stripe Plus is an easy single-click task. If you have the Payments ap
 Read: [Setting Up Basic Stripe Plus Settings](https://github.com/volkswagner/erpusa/wiki/III.-Setup-&-Usage#setting-up-basic-stripe-plus-settings)
 
 ### I need help setting up the Advanced Features.
-
+Setting up Advanced Features requires an understanding of the Stripe webhook and the step-by-step tutorial which can be found [here](https://github.com/volkswagner/erpusa/wiki/III.-Setup-&-Usage#setting-up-advanced-stripe-plus-settings-optional).
