@@ -1,4 +1,4 @@
-# erpUSA
+## erpUSA
 An extension of ERPNext with goodies for users in the USA.
 
 ## Table of Contents
