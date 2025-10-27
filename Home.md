@@ -2,18 +2,23 @@
 An extension of ERPNext with goodies for users in the USA.
 
 ## Table of Contents
-[Overview](https://github.com/volkswagner/erpusa/wiki/I.-Overview)
-[Installation](https://github.com/volkswagner/erpusa/wiki/II.-Installation)
-[Setup & Usage](https://github.com/volkswagner/erpusa/wiki/III.-Setup-&-Usage)
-[Other Setups](https://github.com/volkswagner/erpusa/wiki/IV.-Other-Setups)
-[Additional Information](https://github.com/volkswagner/erpusa/wiki/V.-Additional-Information)
+* [Overview](https://github.com/volkswagner/erpusa/wiki/I.-Overview)
+* [Installation](https://github.com/volkswagner/erpusa/wiki/II.-Installation)
+* [Setup & Usage](https://github.com/volkswagner/erpusa/wiki/III.-Setup-&-Usage)
+* [Other Setups](https://github.com/volkswagner/erpusa/wiki/IV.-Other-Setups)
+* [Additional Information](https://github.com/volkswagner/erpusa/wiki/V.-Additional-Information)
 
 ## News & Updates
 _10/08/2025_ **[In Development] New Feature: Advanced Add in Sales Invoice**
-A new enhancement is coming to erpUSA. In ERPNext's Sales Inoice
+A new enhancement is coming to erpUSA—Advanced Add is a feature to be added to the Sales Invoice doc and it extends the functionality of the Add Multiple button. Here's what to expect:
+1. The items are displayed in a large modal and are presented in a table. More information are available such as the item's group, name, code and description.
+2. The items displayed can also be filtered out according to group, name, code and description.
+3. Adding items is easier and is done in less than five clicks.
 
 _09/28/2025_ **[In Development] New Module: gMaps**
-
+A Google Maps integration is in development for erpUSA. Maps that are in location-reliant DocTypes can be presented with Google Maps instead of OpenStreetMaps. Aside from that a new feature that uses Google Maps is in the works to enhance the Employee Check-in Management experience. Here's what to expect:
+1. DocTypes that use location-services such Employee Check-in, Location, Shift Location can be integrated with Google Maps
+2. A new webpage where managers can monitor employee time-ins.
 
 _09/18/2025_ **New Feature: Stripe Plus Subscription**
 One of the latest enhancements in Stripe Plus is the automatic subscription. With Stripe Plus, setting up and managing Stripe subscriptions are made easy. Here are the features of Stripe Plus Subscription:
