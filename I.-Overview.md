@@ -15,13 +15,14 @@ The repository offers two branch types—erpUSA and Stripe Plus Only. erpUSA inc
 erpUSA has the following submodules:
 
 1. Stripe Plus  
-   - Incorporation of payment configuration to the Stripe checkout/payment page  
-   - Support for different payment methods in the Stripe checkout/payment page  
-   - Assignment of a payment configuration for customers  
-   - Automation of creating payment entry and journal entry based on Stripe events  
-   - Support for custom Payment Gateway Account  
-   - Autofill for bank account field according to account in Payment Entry/Request  
-   - Auto Repeat customization to send payment request instead when auto-repeat is enabled for a Sales Invoice, Sales Order, Purchase Order, Purchase Invoice  
+   - Incorporation of payment configuration to the Stripe checkout/payment page
+   - Support for different payment methods in the Stripe checkout/payment page
+   - Assignment of a payment configuration for customers
+   - Auto-creation of payment entry and journal
+   - Support for custom Payment Gateway Account
+   - Auto-fill for bank_account field in Payment Entry/Request  
+   - Auto Repeat customization to also send a Payment Request on top of sending an email
+   - Auto-pay Subscriptions with Stripe
 2. erpUSA Accounts  
    - Support for single invoice payments     
 3. Payroll Plus  
