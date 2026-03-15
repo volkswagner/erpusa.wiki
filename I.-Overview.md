@@ -24,6 +24,7 @@ erpUSA has the following submodules:
    - Auto Repeat customization to also send a Payment Request on top of sending an email
    - Auto-pay Subscriptions with Stripe
 2. erpUSA Accounts  
-   - Support for single invoice payments     
+   - Single Payment for multiple invoices
+      - A custom button in the Sales Invoice list view that allows combining payment (a single check) for multiple invoices.
 3. Payroll Plus  
    - Custom preview for test slip with overrides
