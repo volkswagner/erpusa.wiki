@@ -34,9 +34,9 @@ When the Customer successfully makes the initial payment, the ERPNext Subscripti
 #### Setting Up Custom Payment Gateway
 There are a lot of advantages in using a Payment Gateway Account. Apart from allowing customers to pay online, Payment Gateway allows (1) associating a Ledger Account, (2) setting a default communication channel, and (3) configuring an email template to a Payment Gateway Account doc. These added features come in handy in simplifying and standardizing Payment Requests. 
 
-These features can still be used without using the built-in Payment Gateway Platforms through a Custom Payment Gateway. Custom Payment Gateway is a Stripe Plus setup that emulates a standard Payment Gateway Account. It can be used in Payment Requests like a standard Payment Gateway Account without the complications of payment_url and checkout page—only the added features.
+These features can still be used without using the built-in Payment Gateway Platforms through a Custom Payment Gateway. Custom Payment Gateway is a Stripe Plus setup that emulates a standard Payment Gateway Account. It can be used in Payment Requests like a standard Payment Gateway Account without the complications of payment_url and checkout page—only the added features.  Below are sets of instructions to setup a Custom Payment Gateway
 
-##### Setting Up Custom Gateway Settings
+##### A. Setting Up Custom Gateway Settings
 A user-made Gateway Settings is the foundation and the most crucial. This imitates the DocTypes Stripe Settings, Razorpay Settings, etc:
 1. Create a new DocType.
 1. Name it with a ‘Settings’ suffix. (For example, ‘Check Settings’)
@@ -46,13 +46,13 @@ A user-made Gateway Settings is the foundation and the most crucial. This imitat
  - Set the naming convention to fieldname and write ‘settings_name’.
 1. Click **Save**.
 
-##### Setting Up Doc for the Custom Gateway Settings
+##### B. Setting Up Doc for the Custom Gateway Settings
 1. Similar to configuring a Stripe Settings, a doc must be created to set up a Payment Gateway:
 1. Create a doc for the Custom Gateway Settings.
 1. Name the custom Settings.
 1. Click **Save**.
 
-##### Setting Up Custom Payment Gateway:
+##### C. Setting Up Custom Payment Gateway:
 1. Create a new Payment Gateway doc.
 1. In the pop-up, click the *Edit Full Form* button to reveal all the necessary fields.
 1. In the form, 
@@ -61,7 +61,7 @@ A user-made Gateway Settings is the foundation and the most crucial. This imitat
  - Select the doc you created in the gateway_controller field.
 1. Click **Save**.
 
-##### Setting Up Custom Payment Gateway Account
+##### D. Setting Up Custom Payment Gateway Account
 1. Create a new Payment Gateway Account doc.
 1. In the form, select the Custom Payment Gateway doc in the payment_gateway field and select the associated Account in payment_account.
 
