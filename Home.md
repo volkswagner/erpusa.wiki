@@ -8,6 +8,13 @@ An extension of ERPNext with goodies for users in the USA.
 * [Other Setups](https://github.com/volkswagner/erpusa/wiki/IV.-Other-Setups)
 * [Additional Information](https://github.com/volkswagner/erpusa/wiki/V.-Additional-Information)
 
+
+09/02/2026   **New Stripe Plus Feature: Payment Method Reusability **
+
+Thanks to [@utopiafallen](https://github.com/volkswagner/erpusa/pull/2), the Stripe Plus Checkout Page now has the ability to reuse payment methods. Before, users had to re-enter their payment information, or use Link to skip entering payment details. But now, users can opt in saving their payment information for future payments.
+
+**Note**: Customers still have to open the payment link and use their saved payment method.
+
 ## News & Updates
 10/08/2025   **[In Development] New Feature: Advanced Add in Sales Invoice**
 
@@ -21,18 +28,6 @@ A new enhancement is coming to erpUSA. Advanced Add is a feature in the Sales In
 A Google Maps integration is in development for erpUSA. Maps that are in location-reliant DocTypes are presented as Google Maps instead of OpenStreetMaps. Aside from that, a new feature that uses Google Maps is in the works to enhance the Employee Check-in Management experience. Here's what to expect:
 1. Google Maps is used for DocTypes that use location-services such Employee Check-in, Location, Shift Location.
 2. A new webpage where managers can monitor employee time-ins.
-
-09/18/2025   **New Feature: Stripe Plus Subscription**
-
-One of the latest enhancements in Stripe Plus is the automatic subscription. With Stripe Plus, setting up and managing Stripe subscriptions are made easy. Here are the features of Stripe Plus Subscription:
-1. Direct setup from Subscription doc (as opposed to Payment Request)
-2. Configurable payment methods
-3. Realtime status from Stripe
-4. Automated accounting (from Sales Invoice to Payment Entry)
-5. Portal for subscribers
-6. Subscription update (change of payment method or plan) process
-7. Customizable request email
-8. Tools to allocate payments or convert a customer to a user
 
 ## FAQs
 ### What is the difference between erpUSA and Stripe Plus?
