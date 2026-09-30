@@ -8,14 +8,14 @@ An extension of ERPNext with goodies for users in the USA.
 * [Other Setups](https://github.com/volkswagner/erpusa/wiki/IV.-Other-Setups)
 * [Additional Information](https://github.com/volkswagner/erpusa/wiki/V.-Additional-Information)
 
-
+## News & Updates
 09/02/2026   **New Stripe Plus Feature: Payment Method Reusability **
 
 Thanks to [@utopiafallen](https://github.com/volkswagner/erpusa/pull/2), the Stripe Plus Checkout Page now has the ability to reuse payment methods. Before, users had to re-enter their payment information, or use Link to skip entering payment details. But now, users can opt in saving their payment information for future payments.
 
 **Note**: Customers still have to open the payment link and use their saved payment method.
 
-## News & Updates
+
 10/08/2025   **[In Development] New Feature: Advanced Add in Sales Invoice**
 
 A new enhancement is coming to erpUSA. Advanced Add is a feature in the Sales Invoice doc that is an improved Add Multiple button. Here's what to expect:
