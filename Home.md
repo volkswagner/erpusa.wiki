@@ -47,10 +47,12 @@ Read: [erpUSA Features](https://github.com/volkswagner/erpusa/wiki/I.-Overview#f
 
 ### What’s the Advanced Features for?
 The Advanced Features is for the automation feature of Stripe Plus. Once set up, Sales Invoices, Payment and Journal Entries are automatically created.
+
 Read: [Setting Up Advanced Stripe Plus Settings (Optional)](https://github.com/volkswagner/erpusa/wiki/III.-Setup-&-Usage#setting-up-advanced-stripe-plus-settings-optional)
 
 ### I need help setting up Stripe Plus.
 Setting up Stripe Plus is an easy single-click task. If you have the Payments app configured, all you have to do is navigate to the Stripe Plus Settings doctype and click 'Enable Stripe Plus'.
+
 Read: [Setting Up Basic Stripe Plus Settings](https://github.com/volkswagner/erpusa/wiki/III.-Setup-&-Usage#setting-up-basic-stripe-plus-settings)
 
 ### I need help setting up the Advanced Features.
