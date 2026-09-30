@@ -9,7 +9,7 @@ An extension of ERPNext with goodies for users in the USA.
 * [Additional Information](https://github.com/volkswagner/erpusa/wiki/V.-Additional-Information)
 
 ## News & Updates
-09/02/2026   **New Stripe Plus Feature: Payment Method Reusability **
+09/02/2026 **New Stripe Plus Feature: Payment Method Reusability**
 
 Thanks to [@utopiafallen](https://github.com/volkswagner/erpusa/pull/2), the Stripe Plus Checkout Page now has the ability to reuse payment methods. Before, users had to re-enter their payment information, or use Link to skip entering payment details. But now, users can opt in saving their payment information for future payments.
 
