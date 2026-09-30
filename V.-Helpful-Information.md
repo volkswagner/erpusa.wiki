@@ -6,12 +6,12 @@ If you have a customer with an active Subscription and you would like their save
 3. In the list, click the customer's subscription to view the details.
 4. Scan the page for the payment method ID with the format: `pmc_xxxxxxxxxx` (usually found at the right sidebar).
 5. Copy the ID.
-6. Run ```bench --site *<your_site>* console``` in terminal.
+6. Run ```bench --site <your_site> console``` in terminal.
 7. In the console, run these commands:
   - ```import stripe```
-  - ```doc =  doc = frappe.get_doc("Stripe Settings", *<stripe_settings_doc_name>*)```
+  - ```doc = frappe.get_doc("Stripe Settings", <stripe_settings_doc_name>)```
   - ```stripe.api_key = doc.get_password('secret_key')```
-  - ```stripe.PaymentMethod.modify(*<payment_method_id>*, allow_redisplay='always') ```
+  - ```stripe.PaymentMethod.modify(<payment_method_id>, allow_redisplay='always') ```
     + This command instructs the payment method to be displayed to the user again because by the default it is hidden.
 8. If the modification is successful, a dict will be displayed in the console; otherwise, an error message.
 
