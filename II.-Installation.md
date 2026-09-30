@@ -19,9 +19,9 @@ Run the following commands in the bench console to install the whole erpUSa:
 
 1. ```bench get-app https://github.com/volkswagner/erpusa```
 2. ```bench get-app https://github.com/volkswagner/erpusa```
-3. ```bench \--site \<sitename\> install-app erpusa```
-4. ```bench \--site \<sitename\> migrate```  
-5. ```bench \--site \<sitename\> build``` 
+3. ```bench --site <sitename> install-app erpusa```
+4. ```bench --site <sitename> migrate```  
+5. ```bench --site <sitename> build``` 
 6. ```bench restart```
 
 ## Installing Stripe Plus Only
@@ -29,8 +29,8 @@ Run the following commands in the bench console to install the whole erpUSa:
 Run the following commands in the bench console to install Stripe Plus only:
 
 1. ```bench get-app https://github.com/volkswagner/erpusa```
-2. ```bench get-app \--branch stripe-plus https://github.com/volkswagner/erpusa```
-3. ```bench \--site \<sitename\> install-app erpusa```  
-4. ```bench \--site \<sitename\> migrate```  
-5. ```bench \--site \<sitename\> build```
+2. ```bench get-app --branch stripe-plus https://github.com/volkswagner/erpusa```
+3. ```bench --site <sitename> install-app erpusa```  
+4. ```bench --site <sitename> migrate```  
+5. ```bench --site <sitename> build```
 6. ```bench restart```
