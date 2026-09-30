@@ -12,7 +12,7 @@ If you have a customer with an active Subscription and you would like their save
     - ```doc = frappe.get_doc("Stripe Settings", <stripe_settings_doc_name>)```
     - ```stripe.api_key = doc.get_password('secret_key')```
     - ```stripe.PaymentMethod.modify(<payment_method_id>, allow_redisplay='always') ```
-    + This command instructs the payment method to be displayed to the user again because by the default it is hidden.
+        + This command instructs the payment method to be displayed to the user again because by the default it is hidden.
 8. If the modification is successful, a dict will be displayed in the console; otherwise, an error message.
 
 ### Stripe Plus Automation Workflows
