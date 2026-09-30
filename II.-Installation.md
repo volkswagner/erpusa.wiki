@@ -3,14 +3,14 @@ erpUSA requires the Stripe SDK and the ERPNEXT and Payments apps to run.
 ## Installing Dependencies
 
 1. Install ERPNEXT by running the following commands in the bench console (ref: [https://github.com/frappe/erpnext](https://github.com/frappe/erpnext)):  
-   a. ```bench get-app https://github.com/frappe/erpnext```
-   b. ```bench --site <sitename> install-app erpnext```
-2. Install Payments by running the following commands in the bench console (ref: [https://github.com/frappe/payments](https://github.com/frappe/payments)) :  
-   a. ```bench get-app payments```  
-   b. ```bench --site <sitename> install-app payments```
-3. Install the Stripe SDK by running the following commands (ref: [https://github.com/stripe/stripe-python](https://github.com/stripe/stripe-python))  
-   a. ```pip install --upgrade stripe```
-   b. ```python setup.py install```
+   - ```bench get-app https://github.com/frappe/erpnext```
+   - ```bench --site <sitename> install-app erpnext```
+2. Install Payments by running the following commands in the bench console (ref: [https://github.com/frappe/payments](https://github.com/frappe/payments)):  
+   - ```bench get-app payments```  
+   - ```bench --site <sitename> install-app payments```
+3. Install the Stripe SDK by running the following commands (ref: [https://github.com/stripe/stripe-python](https://github.com/stripe/stripe-python)) 
+   - ```pip install --upgrade stripe```
+   - ```python setup.py install```
       
 
 ## Installing erpUSA
