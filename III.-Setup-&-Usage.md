@@ -106,9 +106,9 @@ Sales Invoice and Orders paid through Stripe can automatically have a Payment En
 Bank Deposits made by Stripe (Payouts) can automatically be accounted for via Journal Entry as part of the Advanced Features. This requires an existing payout in your Stripe dashboard.
 
 1. Under the ERP-Stripe Accounts table, bind a Stripe Payout Account with an ERPNEXT account and bank account:  
-   1. Select the dedicated Account for Stripe for ```erp_account```.  
-   2. Select the Bank Account for ```erp_bank_account```.  
-   3. Go to your Stripe dashboard and select a Payout
-   4. In the Payout details, look for the bank account ID (format: ```ba_xxxxxxxxxx```) and copy it.
-   5. Paste the copied ID to the ```stripe_payout_account```.
+   - Select the dedicated Account for Stripe for ```erp_account```.  
+   - Select the Bank Account for ```erp_bank_account```.  
+   - Go to your Stripe dashboard and select a Payout
+   - In the Payout details, look for the bank account ID (format: ```ba_xxxxxxxxxx```) and copy it.
+   - Paste the copied ID to the ```stripe_payout_account```.
 2. Depending on your preference, check the *Autosubmit journal entry* checkbox to have the Journal Entries submitted upon creation.  
