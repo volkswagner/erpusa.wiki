@@ -42,8 +42,8 @@ A user-made Gateway Settings is the foundation and the most crucial. This imitat
 1. Name it with a ‘Settings’ suffix. (For example, ‘Check Settings’)
 1. Add a Data-type field named ‘settings_name’ and make it mandatory.
 1. In the settings of the DocType, 
- - Check the Custom? field. This is crucial as this will recognize the doctype as a Custom Gateway Settings.
- - Set the naming convention to fieldname and write ‘settings_name’.
+   - Check the Custom? field. This is crucial as this will recognize the doctype as a Custom Gateway Settings.
+   - Set the naming convention to fieldname and write ‘settings_name’.
 1. Click **Save**.
 
 ### II. Setting Up Doc for the Custom Gateway Settings
@@ -56,9 +56,9 @@ A user-made Gateway Settings is the foundation and the most crucial. This imitat
 1. Create a new Payment Gateway doc.
 1. In the pop-up, click the *Edit Full Form* button to reveal all the necessary fields.
 1. In the form, 
- - Name the gateway. 
- - Select the Custom Gateway Settings for gateway_settings field
- - Select the doc you created in the gateway_controller field.
+   - Name the gateway. 
+   - Select the Custom Gateway Settings for gateway_settings field
+   - Select the doc you created in the gateway_controller field.
 1. Click **Save**.
 
 ### IV. Setting Up Custom Payment Gateway Account
