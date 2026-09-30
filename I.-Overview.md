@@ -1,10 +1,10 @@
 ## Introduction
 
-erpUSA is a Frappe app that extends the functionality of the [Payments](https://github.com/frappe/payments) and [ERPNext](https://github.com/frappe/erpnext) apps. It adds features that are useful in sales and accounting.
+erpUSA is a Frappe app that extends the functionalities of the [Payments](https://github.com/frappe/payments) and [ERPNext](https://github.com/frappe/erpnext) apps. It adds features that are useful in sales and accounting.
 
 ## Stripe Plus
 
-Stripe Plus is the flagship feature of erpUSA. It upgrades the Stripe checkout offered by the Payments app by giving more payment options other than card. It also automates accounting by automatically generating a sales invoice, payment entry and journal entry for Stripe-powered payments.
+Stripe Plus is the flagship feature of erpUSA. It upgrades the Stripe checkout offered by the Payments app by giving more payment options other than card. It also automates accounting by automatically generating a Sales Invoice, Payment Entry and Journal Entry for Stripe-powered payments.
 
 ## erpUSA vs Stripe Plus
 
