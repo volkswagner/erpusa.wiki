@@ -1,3 +1,20 @@
+### High-Code Tutorials
+If you have a customer with an active Subscription and you would like their saved payment method to appear for their checkout pages, you can do it via ```bench console```. Follow the steps below. **Note: Communicate this to your customer beforehand to avoid issues.**
+
+1. Go to your stripe.com dashboard.
+2. From the sidebar, click *Subscriptions*.
+3. In the list, click the customer's subscription to view the details.
+4. Scan the page for the payment method ID with the format: `pmc_xxxxxxxxxx` (usually found at the right sidebar).
+5. Copy the ID.
+6. Run ```bench --site *<your_site>* console``` in terminal.
+7. In the console, run these commands:
+- ``` import stripe ```
+- ``` doc =  doc = frappe.get_doc("Stripe Settings", *<stripe_settings_doc_name>*)```
+- ``` stripe.api_key = doc.get_password('secret_key')```
+- ``` stripe.PaymentMethod.modify(*<payment_method_id>*, allow_redisplay='always') ```
+ - This command instructs the payment method to be displayed to the user again because by the default it is hidden.
+8. If the modification is successful, a dict will be displayed in the console; otherwise, an error message.
+
 ### Stripe Plus Automation Workflows
 There are two automation workflows that Stripe Plus facilitates—one for customer payments and one for payouts.
 
