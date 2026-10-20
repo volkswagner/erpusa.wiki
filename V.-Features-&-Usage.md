@@ -29,4 +29,11 @@ If the automation fails to create a Payment Entry, the button **Retry PE** is av
      - The creation failed.
 
 ### Subscription
-Once a Subscription is set up, Stripe Plus automates the payment for every invoice created for it. If there are no 
+Once a Subscription is set up, Stripe Plus automates the payment for every invoice created for it. If there are no unpaid sales invoices, an advance payment will be created instead and will be allocated later on. 
+
+#### Feature: Subscriptions Portal (for Customers)
+Customers can access view and modify their subscriptions via the portal. In the portal, the customer can change their payment method, request for a plan change, subscription cancellation or renewal. The payment method change can be immediately done by the customer in the portal but the requests require admin approval.
+
+#### Feature: Apply an Update Request
+In the Subscription doc, an admin can approve or decline an update request. 
+
