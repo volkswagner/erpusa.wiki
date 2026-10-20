@@ -12,4 +12,18 @@ The entire accounting of a single Stripe transaction is recorded through the doc
 
 Merchant Payment is based on the Stripe object [Balance Transaction](https://docs.stripe.com/api/balance_transactions) so fields `created`, `available_on`, `gross_amount`, `net_amount` and `merchant_fee` are also part of it.
 
-#### Button: Retry PE
+#### Troubleshooting: Missing Information
+If the automation fails to complete the information (missing `merchant_transaction_id`, `gross_amount`, `net_amount`, etc.) the button Update Transaction Details is available to help automatically fill in the missing fields. To use the button:
+  1. In the action bar, click Update Transaction Details.
+  2. If the update is successful, a success message will appear and the fields will be successfully set; otherwise, an error will pop up.
+
+#### Troubleshooting: Missing Payment Entry
+If the automation fails to create a Payment Entry, the button **Retry PE** is available to help automatically create one. To use the button:
+  1. Go to the Merchant Payment list.
+  2. Filter the list according to either the Associated Payment Request, Sales Order or Sales Invoice, depending on the information you have.
+  3. Select the first result in the list.
+  4. In the action bar, click Retry PE.
+  5. There can be three outcomes in retrying the payment:
+     - The Payment Entry already exists so it will just be linked to the doc.
+     - The Payment Entry does not exist so it will be created and linked to the doc.
+     - The creation failed.
