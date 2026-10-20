@@ -27,3 +27,6 @@ If the automation fails to create a Payment Entry, the button **Retry PE** is av
      - The Payment Entry already exists so it will just be linked to the doc.
      - The Payment Entry does not exist so it will be created and linked to the doc.
      - The creation failed.
+
+### Subscription
+Once a Subscription is set up, Stripe Plus automates the payment for every invoice created for it. If there are no 
