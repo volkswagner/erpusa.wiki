@@ -31,9 +31,34 @@ If the automation fails to create a Payment Entry, the button **Retry PE** is av
 ### Subscription
 Once a Subscription is set up, Stripe Plus automates the payment for every invoice created for it. If there are no unpaid sales invoices, an advance payment will be created instead and will be allocated later on. 
 
+Advance Payments are linked in the Connections tab under Selling. Clicking on the hyperlink will redirect to the Payment Entry list with filters:
+  - `status` = Submitted
+  - `reference_no`like pi%
+  - `payment_entry_reference` is null
+  - `party` = [customer]
+
 #### Feature: Subscriptions Portal (for Customers)
-Customers can access view and modify their subscriptions via the portal. In the portal, the customer can change their payment method, request for a plan change, subscription cancellation or renewal. The payment method change can be immediately done by the customer in the portal but the requests require admin approval.
+Customers can access view and modify their subscriptions via the **portal**. In the portal, the customer can change their payment method, request for a plan change, subscription cancellation or renewal. The payment method change can be immediately done by the customer in the portal but the requests require admin approval.
 
 #### Feature: Apply an Update Request
-In the Subscription doc, an admin can approve or decline an update request. 
+In the Subscription doc, an admin can approve or decline a customer's update request. Pending update requests are linked in the Connections section under Management. Clicking the hyperlink redirects to the list of Subscription Update Requests for the Subscription.
+
+To apply an Update Request, click the Tools dropdown and select **Apply Update Request**. A table of requests will be displayed with rows showing details for each request. Choose a request to apply by clicking the Apply button found in each row. Depending on the type of request, the button behaves differently:
+  1. Cancellation:
+      a. If the `cancellation_date` is on the day or past the `subscription_end_date`, the subscription will be cancelled immediately.
+      b. If the `cancellation_date` is in the future, the `subscription_end_date` will be changed and the tab will automatically scroll to the field.
+  2. Resubscription
+      a. If the `resubscription_date` is on the day or past the `subscription_start_date`, the subscription will be renewed immediately.
+      b. If the `resubscription_date` is in the future, the `subscription_start_date` will be changed and the tab will automatically scroll to the field.
+  3. Plan Change
+      [No additional actions]
+
+In addition, a prompt will appear where the admin can add approval notes before the update is applied.
+
+#### Feature: Redisplay Payment Method
+The subscription payment method of a customer can be reused for single payment checkout through **Redisplay Payment Method**. By default the payment details entered for the subscription auto-charging is hidden. Clicking the button allows it be visible and reusable in all future checkouts without the need for re-entering the details. To use the feature, click the Tools dropdown and select **Redisplay Payment Method**.
+
+
+
+
 
