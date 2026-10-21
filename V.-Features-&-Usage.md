@@ -58,6 +58,14 @@ In addition, a prompt will appear where the admin can add approval notes before 
 #### Feature: Redisplay Payment Method
 The subscription payment method of a customer can be reused for single payment checkout through **Redisplay Payment Method**. By default the payment details entered for the subscription auto-charging is hidden. Clicking the button allows it be visible and reusable in all future checkouts without the need for re-entering the details. To use the feature, click the Tools dropdown and select **Redisplay Payment Method**.
 
+#### Feature: Look for Unallocated Payments
+If there are Stripe payments that are not accounted for in Advance Payments or unassigned to a Sales Invoice, **Look for Unallocated Payments** can come in handy. This feature queries Stripe Transactions that are not referenced in any Payment Entry, displays it to the user, and gives the option to allocate them. To use the feature:
+  1. Click the Tools dropdown and select **Look for Unallocated Payments**.
+  2. A pop-up will appear with a table of Stripe Transactions.
+  3. Tick the transactions you want to account for and click **Allocate Payments**.
+  4. Automatically, payments are created and are allocated to unpaid invoices. If there's none, they will be considered as Advance Payments.
+
+
 
 
 
