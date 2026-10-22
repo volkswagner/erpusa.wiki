@@ -7,13 +7,13 @@ In addition, Stripe Log is registered as a log-type doctype. So, Stripe Logs can
   3. Choose Stripe Log and set your frequency (default is 30).
   4. Click **Save**.
 
-### Accounting Automation
+### Accounting Automation: Payment Entry
 The entire accounting of a single Stripe transaction is recorded through the doctype **Merchant Payment**. Fields `source`, `payment_status`, `payment_method`, 'customer`, 'associated_payment_request`, `associated_sales_order`, `associated_sales_invoice`, `associated_subscription`, `associated_payment entry` are found in the doctype
 
 Merchant Payment is based on the Stripe object [Balance Transaction](https://docs.stripe.com/api/balance_transactions) so fields `created`, `available_on`, `gross_amount`, `net_amount` and `merchant_fee` are also part of it.
 
 #### Troubleshooting: Missing Information
-If the automation fails to complete the information (missing `merchant_transaction_id`, `gross_amount`, `net_amount`, etc.) the button Update Transaction Details is available to help automatically fill in the missing fields. To use the button:
+If the automation fails to complete the information (missing `merchant_transaction_id`, `gross_amount`, `net_amount`, etc.) the button **Update Transaction Details** is available to help automatically fill in the missing fields. To use the button:
   1. In the action bar, click Update Transaction Details.
   2. If the update is successful, a success message will appear and the fields will be successfully set; otherwise, an error will pop up.
 
@@ -56,14 +56,14 @@ To apply an Update Request, click the Tools dropdown and select **Apply Update R
 In addition, a prompt will appear where the admin can add approval notes before the update is applied.
 
 #### Feature: Redisplay Payment Method
-The subscription payment method of a customer can be reused for single payment checkout through **Redisplay Payment Method**. By default the payment details entered for the subscription auto-charging is hidden. Clicking the button allows it be visible and reusable in all future checkouts without the need for re-entering the details. To use the feature, click the Tools dropdown and select **Redisplay Payment Method**.
+The subscription payment method of a customer can be reused for single payment checkout through **Redisplay Payment Method**. By default the payment details entered for the subscription auto-charging is hidden. Clicking the button allows it to be visible and reusable in all future checkouts without the need for re-entering the details. To use the feature, click the Tools dropdown and select **Redisplay Payment Method**.
 
 #### Feature: Look for Unallocated Payments
 If there are Stripe payments that are not accounted for in Advance Payments or unassigned to a Sales Invoice, **Look for Unallocated Payments** can come in handy. This feature queries Stripe Transactions that are not referenced in any Payment Entry, displays it to the user, and gives the option to allocate them. To use the feature:
   1. Click the Tools dropdown and select **Look for Unallocated Payments**.
   2. A pop-up will appear with a table of Stripe Transactions.
   3. Tick the transactions you want to account for and click **Allocate Payments**.
-  4. Automatically, payments are created and are allocated to unpaid invoices. If there's none, they will be considered as Advance Payments.
+  4. Automatically, payments are created and are allocated to unpaid invoices. If there's none, they will be recorded as Advance Payments.
 
 
 
