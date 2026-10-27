@@ -56,7 +56,7 @@ Advance Payments are linked in the Connections tab under Selling. Clicking on th
   - `party` = [customer]
 
 #### Feature: Subscriptions Portal (for Customers)
-Customers can access view and modify their subscriptions via the **portal**. In the portal, the customer can change their payment method, request for a plan change, subscription cancellation or renewal. The payment method change can be immediately done by the customer in the portal but the requests require admin approval.
+Customers can access, view and modify their subscriptions via the **portal**. In the portal, the customer can change their payment method, request for a plan change, a subscription cancellation or renewal. The payment method change can be immediately done by the customer in the portal but the requests require admin approval.
 
 #### Feature: Apply an Update Request
 In the Subscription doc, an admin can approve or decline a customer's update request. Pending update requests are linked in the Connections section under Management. Clicking the hyperlink redirects to the list of Subscription Update Requests for the Subscription.
