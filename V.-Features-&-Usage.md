@@ -87,7 +87,7 @@ If there are Stripe payments that are not accounted for in Advance Payments or u
 ### Auto Repeat and Subscription Stripe Plus
 With Stripe Plus, accounting in both Auto Repeat and Subscription can be streamlined. Each doctype can be uniquely configured to use Stripe and automate generation of Payment Request or Payment Entries.
 
-Auto Repeat is best applied to billings where the Customer has to pay every time a Sales Invoice is created. Subscription is best used for consistent billing and automatic payments.
+Auto Repeat is best for billings where the customer prefers to manually approve/pay. Subscription is best used for consistent billing and automatic recurring payments.
 
 
 
