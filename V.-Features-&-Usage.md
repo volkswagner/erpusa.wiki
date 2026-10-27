@@ -7,10 +7,23 @@ In addition, Stripe Log is registered as a log-type doctype. So, Stripe Logs can
   3. Choose Stripe Log and set your frequency (default is 30).
   4. Click **Save**.
 
+### Accounting Automation: Stripe Objects
+Stripe objects sent to the webhook receiver are recorded in the database and saved accordingly:
+  1. Charge: Stripe Transaction
+  2. Payment Intent: Stripe Transaction
+  3. Payout: Stripe Payout
+
+The objects saved depend on the configuration set for the webhook destination.
+
 ### Accounting Automation: Payment Entry
 The entire accounting of a single Stripe transaction is recorded through the doctype **Merchant Payment**. Fields `source`, `payment_status`, `payment_method`, 'customer`, 'associated_payment_request`, `associated_sales_order`, `associated_sales_invoice`, `associated_subscription`, `associated_payment entry` are found in the doctype
 
 Merchant Payment is based on the Stripe object [Balance Transaction](https://docs.stripe.com/api/balance_transactions) so fields `created`, `available_on`, `gross_amount`, `net_amount` and `merchant_fee` are also part of it.
+
+### Accounting Automation: Journal Entry
+Whenever Stripe sends out a Payout object, a counterpart Journal Entry is created. During creation, Stripe Plus checks for the account's minimum balance and then makes its own calculation for the total based on the saved Stripe Transaction in the database. If the Stripe payout and calculation totals match, a Journal Entry will be successfully made. If they don't match, an email will be sent to the admin with varying content depending on the minimum balance amount:
+   1. If minimum balance is greater than zero, the amount will be specified in the email.
+   2. If minimum balance is zero, a tabulation of the calculation will be presented including the totals of the Fees, Charges, Refunds and Adjustments.
 
 #### Troubleshooting: Missing Information
 If the automation fails to complete the information (missing `merchant_transaction_id`, `gross_amount`, `net_amount`, etc.) the button **Update Transaction Details** is available to help automatically fill in the missing fields. To use the button:
