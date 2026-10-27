@@ -41,7 +41,7 @@ If the automation fails to create a Payment Entry, the button **Retry PE** is av
      - The Payment Entry does not exist so it will be created and linked to the doc.
      - The creation failed.
 
-### Subscription
+### Subscription with Stripe Plus
 Once a Subscription is set up, Stripe Plus creates a counterpart subscription in stripe.com. A successful sync of the subscriptions (depending if enabled in the settings) registers the customer as a portal user. Thereafter, Stripe Plus automates the payment for every invoice created for it. If there are no unpaid Sales Invoices, an Advance Payment will be created instead and will be allocated later on. 
 
 Advance Payments are linked in the Connections tab under Selling. Clicking on the hyperlink will redirect to the Payment Entry list with filters:
