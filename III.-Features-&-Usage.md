@@ -55,8 +55,6 @@ Advance Payments are linked in the Connections tab under Selling. Clicking on th
   - `payment_entry_reference` is null
   - `party` = [customer]
 
-To set up a Subscription with Stripe, read [Setting Up Subscription with Stripe Plus](https://github.com/volkswagner/erpusa/wiki/IV.-Other-Setups#setting-up-subscription-with-stripe-plus)
-
 #### Feature: Subscriptions Portal (for Customers)
 Customers can access view and modify their subscriptions via the **portal**. In the portal, the customer can change their payment method, request for a plan change, subscription cancellation or renewal. The payment method change can be immediately done by the customer in the portal but the requests require admin approval.
 
@@ -74,6 +72,8 @@ To apply an Update Request, click the Tools dropdown and select **Apply Update R
       [No additional actions]
 
 In addition, a prompt will appear where the admin can add approval notes before the update is applied.
+
+To set up a Subscription with Stripe, see [Setting Up Subscription with Stripe Plus](https://github.com/volkswagner/erpusa/wiki/IV.-Other-Setups#setting-up-subscription-with-stripe-plus).
 
 #### Feature: Redisplay Payment Method
 The subscription payment method of a customer can be reused for single payment checkout through **Redisplay Payment Method**. By default the payment details entered for the subscription auto-charging is hidden. Clicking the button allows it to be visible and reusable in all future checkouts without the need for re-entering the details. To use the feature, click the Tools dropdown and select **Redisplay Payment Method**.
