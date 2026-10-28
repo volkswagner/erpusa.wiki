@@ -1,7 +1,8 @@
 ### Stripe Plus Checkout
 **Stripe Plus** extends the features of the Payments app by allowing other payment methods aside from card payment, and customizing the checkout page. 
 
-To enable Stripe Plus:
+#### Enabling Stripe Plus
+
   1. Go to Stripe Plus Settings.  
   2. Click the *Enable Stripe Plus* checkbox.
   3. Click **Save**.
