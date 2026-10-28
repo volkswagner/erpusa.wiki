@@ -37,5 +37,10 @@ Configurations readily available in one’s Stripe account (in stripe.com) can s
 4. Optional: Bind a customer by adding a customer in the Affected Customers table.
 5. Click **Save**.
 
+### Auto Repeat with Stripe Plus
+In Auto Repeat, Stripe Plus automates the workflow by sending a Payment Request email instead of the default templated email. The Payment Request can be customized further to use a payment gateway account, similar to manually made requests.The advantage of using Auto Repeat with Stripe Plus is the hands-free accomplishment of (1) generating a recurring Sales Invoice, (2) making a Payment Request, and (3) creating a Payment Entry.
+
+To set up an Auto Repeat with Stripe, read [Setting Up Auto Repeat with Stripe Plus](https://github.com/volkswagner/erpusa/wiki/IV.-Other-Setups#setting-up-auto-repeat-with-stripe-plus).
+
 
  
