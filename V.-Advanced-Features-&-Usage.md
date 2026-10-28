@@ -1,3 +1,33 @@
+### Advanced Features
+When the Stripe account is connected to Stripe Plus' webhook receiver, additional features will be unlocked such as logging, notifications and accounting automation (automatic payment entry and payout journal entry).
+
+#### Enabling Advanced Features
+  1. Go to your Stripe dashboard. Navigate to the bottom bar and look for the *Developers* menu button.  
+  2. Click the button and choose *Webhooks*. Wait until a pane appears.  
+  3. From the pane, click the **Add destination** button.  
+  4. Select all events related to Charge, Payment Intent, Setup Intent and Payout, then click **Continue**.  
+  5. Choose the destination type to *Webhook endpoint*, then continue.  
+  6. Set a destination name and set the endpoint url to ```https://<sitename>/api/method/erpusa.stripe_plus.api.webhook_receiver.receive_stripe_events```.  
+  7. Finally, create the destination.  
+  8. Once the destination is created, look for its signing secret and copy it.
+  9. Go back to your site and open Stripe Plus Settings. Click the Advanced Features tab.
+  10. In the Signing Secret List table, add a row where the Stripe Settings is the account you used and the Signing Secret is the text you copied.
+
+### Email Notifications
+When Email Notifications is enabled, the admin will be notified of the customer payment updates and journal entry errors. The admin mat receive the following notifications:
+  1. successful customer payment (realtime)
+  2. successful customer payment (scheduled digest)
+  3. failed accounting automations
+  4. failed customer payment
+  5. failed journal entry creation
+
+#### Enabling Email Notifications
+
+  1. Click the *Turn on email notifications* checkbox.  
+  2. Change the ```notification_method``` to *Realtime* to get notified exactly when a payment is made or to *Daily Digest* to get a summarized list of payments based on a schedule.  
+  3. Add at least one email address in the ```notification_recipient``` field. For multiple recipients, separate the email addresses with a comma (,).  
+  4. For Daily Digest notifications, populate the Notification Schedule table. Add at least one by choosing an hour and minute precision. Add an optional label next to the schedule to replace the time string in the email.
+
 ### Logging
 Stripe events are logged through the doctype **Stripe Log**. The data saved in this doctype are `datetime_received`, `event_id`, `event_type` and `event_data`. If the webhook receiver encounters any issue, Stripe Log can help in diagnosing and troubleshooting.
 
@@ -20,10 +50,12 @@ The entire accounting of a single Stripe transaction is recorded through the doc
 
 Merchant Payment is based on the Stripe object [Balance Transaction](https://docs.stripe.com/api/balance_transactions) so fields `created`, `available_on`, `gross_amount`, `net_amount` and `merchant_fee` are also part of it.
 
-### Accounting Automation: Journal Entry
-Whenever Stripe sends out a Payout object, a counterpart Journal Entry is created. During creation, Stripe Plus checks for the account's minimum balance and then makes its own calculation for the total based on the saved Stripe Transaction in the database. If the Stripe payout and calculation totals match, a Journal Entry will be successfully made. If they don't match, an email will be sent to the admin with varying content depending on the minimum balance amount:
-   1. If minimum balance is greater than zero, the amount will be specified in the email.
-   2. If minimum balance is zero, a tabulation of the calculation will be presented including the totals of the Fees, Charges, Refunds and Adjustments.
+#### Enabling Automation for Payment Entry
+Sales Invoice and Orders paid through Stripe can automatically have a Payment Entry as part of the Advanced Features.
+
+1. Select an Admin or Accounts Manager for the ```user_to_authorize``` to allow the creation of Payment Entry in the background.  
+2. Set a ```merchant_fee_account``` and a ```merchant_fee_cost_center```.   
+3. Depending on your preference, check the *Autosubmit payment entry* checkbox to have the Payment Entries submitted upon creation.
 
 #### Troubleshooting: Missing Information
 If the automation fails to complete the information (missing `merchant_transaction_id`, `gross_amount`, `net_amount`, etc.) the button **Update Transaction Details** is available to help automatically fill in the missing fields. To use the button:
@@ -40,6 +72,22 @@ If the automation fails to create a Payment Entry, the button **Retry PE** is av
      - The Payment Entry already exists so it will just be linked to the doc.
      - The Payment Entry does not exist so it will be created and linked to the doc.
      - The creation failed.
+
+### Accounting Automation: Journal Entry
+Whenever Stripe sends out a Payout object, a counterpart Journal Entry is created. During creation, Stripe Plus checks for the account's minimum balance and then makes its own calculation for the total based on the saved Stripe Transaction in the database. If the Stripe payout and calculation totals match, a Journal Entry will be successfully made. If they don't match, an email will be sent to the admin with varying content depending on the minimum balance amount:
+   1. If minimum balance is greater than zero, the amount will be specified in the email.
+   2. If minimum balance is zero, a tabulation of the calculation will be presented including the totals of the Fees, Charges, Refunds and Adjustments.
+
+#### Enabling Automation for Journal Entry
+Bank Deposits made by Stripe (Payouts) can automatically be accounted for via Journal Entry as part of the Advanced Features. This requires an existing payout in your Stripe dashboard.
+
+   1. Under the ERP-Stripe Accounts table, bind a Stripe Payout Account with an ERPNEXT account and bank account:  
+      - Select the dedicated Account for Stripe for ```erp_account```.  
+      - Select the Bank Account for ```erp_bank_account```.  
+      - Go to your Stripe dashboard and select a Payout
+      - In the Payout details, look for the bank account ID (format: ```ba_xxxxxxxxxx```) and copy it.
+      - Paste the copied ID to the ```stripe_payout_account```.
+   2. Depending on your preference, check the *Autosubmit journal entry* checkbox to have the Journal Entries submitted upon creation.
 
 ### Auto Repeat with Stripe Plus
 In Auto Repeat, Stripe Plus automates the workflow by sending a Payment Request email instead of the default templated email. The Payment Request can be customized further to use a payment gateway account, similar to manually made requests.The advantage of using Auto Repeat with Stripe Plus is the hands-free accomplishment of (1) generating a recurring Sales Invoice, (2) making a Payment Request, and (3) creating a Payment Entry.
