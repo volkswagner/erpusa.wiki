@@ -89,11 +89,6 @@ Bank Deposits made by Stripe (Payouts) can automatically be accounted for via Jo
       - Paste the copied ID to the ```stripe_payout_account```.
    2. Depending on your preference, check the *Autosubmit journal entry* checkbox to have the Journal Entries submitted upon creation.
 
-### Auto Repeat with Stripe Plus
-In Auto Repeat, Stripe Plus automates the workflow by sending a Payment Request email instead of the default templated email. The Payment Request can be customized further to use a payment gateway account, similar to manually made requests.The advantage of using Auto Repeat with Stripe Plus is the hands-free accomplishment of (1) generating a recurring Sales Invoice, (2) making a Payment Request, and (3) creating a Payment Entry.
-
-To set up an Auto Repeat with Stripe, read [Setting Up Auto Repeat with Stripe Plus](https://github.com/volkswagner/erpusa/wiki/IV.-Other-Setups#setting-up-auto-repeat-with-stripe-plus).
-
 ### Subscription with Stripe Plus
 Once a Subscription is set up, Stripe Plus creates a counterpart subscription in stripe.com. A successful sync of the subscriptions (depending if enabled in the settings) registers the customer as a portal user. Thereafter, Stripe Plus automates the payment for every invoice created for it. If there are no unpaid Sales Invoices, an Advance Payment will be created instead and will be allocated later on. 
 
