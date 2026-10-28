@@ -9,7 +9,7 @@
 
 When Stripe Plus is enabled, the following fields will be available in Payment Request:
   1. `do_not_create_invoice` When checked, a Sales Invoice will be created for a Sales Order during Payment Entry creation. (Requires Advanced Features to be set up)
-  2. `payment_method_configuration` A set of payment methods that will appear in the customer's checkout page. If the field is empty, the default payment method configuration of the Stripe account will be used. (For more information, see [Payment Method Configuration](https://docs.stripe.com/payments/payment-method-configurations)
+  2. `payment_method_configuration` A set of payment methods that will appear in the customer's checkout page. If the field is empty, the default payment method configuration of the Stripe account will be used. (For more information, see [Payment Method Configuration])(https://docs.stripe.com/payments/payment-method-configurations)
 
 #### Customizing the Checkout/Payment Page (Optional)
 
