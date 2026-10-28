@@ -55,7 +55,7 @@ Once the Auto Repeat is initially set up, do the following.
 ### Custom Payment Gateway
 There are a lot of advantages in using a Payment Gateway Account. Apart from allowing customers to pay online, Payment Gateway allows (1) associating a Ledger Account, (2) setting a default communication channel, and (3) configuring an email template to a Payment Gateway Account doc. These added features come in handy in simplifying and standardizing Payment Requests. 
 
-These features can still be used without using the built-in Payment Gateway Platforms through a Custom Payment Gateway. Custom Payment Gateway is a Stripe Plus setup that emulates a standard Payment Gateway Account. It can be used in Payment Requests like a standard Payment Gateway Account without the complications of payment_url and checkout page—only the added features.  Below are sets of instructions to setup a Custom Payment Gateway
+These features can still be used without using the built-in Payment Gateway Platforms through a Custom Payment Gateway. Custom Payment Gateway is a Stripe Plus setup that emulates a standard Payment Gateway Account. It can be used in Payment Requests like a standard Payment Gateway Account without the complications of payment_url and checkout page—only the added features. Below are the chronological instructions to setup a Custom Payment Gateway.
 
 #### I. Setting Up Custom Gateway Settings
 A user-made Gateway Settings is the foundation and the most crucial. This imitates the DocTypes Stripe Settings, Razorpay Settings, etc:
