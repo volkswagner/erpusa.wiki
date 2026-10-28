@@ -13,6 +13,7 @@ When Stripe Plus is enabled, the following fields will be available in Payment R
 #### Customizing the Checkout/Payment Page (Optional)
 The header of the Checkout/Payment page displays the company’s name and logo. But in the Stripe Plus Settings, these can be overridden.. To override them, set a value for the ```payment_page_company_name``` and ```payment_page_company_logo``` fields.
 
+***
 
 ### Stripe Payment Method Configuration
 A Stripe Payment Method Configuration is a collection of payment methods. It is customizable and can be chosen for a specific Customer or Payment Request.
@@ -33,6 +34,7 @@ Configurations readily available in one’s Stripe account (in stripe.com) can s
 4. Optional: Bind a customer by adding a customer in the Affected Customers table.
 5. Click **Save**.
 
+***
 
 ### Auto Repeat with Stripe Plus
 In Auto Repeat, Stripe Plus automates the workflow by sending a Payment Request email instead of the default templated email. The Payment Request can be customized further to use a payment gateway account, similar to manually made requests. The advantage of using Auto Repeat with Stripe Plus is the hands-free accomplishment of (1) generating a recurring Sales Invoice, (2) making a Payment Request, and (3) creating a Payment Entry.
@@ -49,6 +51,7 @@ Once the Auto Repeat is initially set up, do the following.
   6. If it’s for Stripe, choose a Payment Method Configuration.
   7. Click **Save**.
 
+***
 
 ### Custom Payment Gateway
 There are a lot of advantages in using a Payment Gateway Account. Apart from allowing customers to pay online, Payment Gateway allows (1) associating a Ledger Account, (2) setting a default communication channel, and (3) configuring an email template to a Payment Gateway Account doc. These added features come in handy in simplifying and standardizing Payment Requests. 
