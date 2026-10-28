@@ -15,6 +15,7 @@ When Stripe Plus is enabled, the following fields will be available in Payment R
 
 The header of the Checkout/Payment page displays the company’s name and logo. But in the Stripe Plus Settings, these can be overridden.. To override them, set a value for the ```payment_page_company_name``` and ```payment_page_company_logo``` fields.
 
+
 ### Stripe Payment Method Configuration
 A Stripe Payment Method Configuration is a collection of payment methods. It is customizable and can be chosen for a specific Customer or Payment Request.
 
