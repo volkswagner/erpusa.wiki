@@ -16,7 +16,7 @@ The header of the Checkout/Payment page displays the company’s name and logo. 
 ***
 
 ### Stripe Payment Method Configuration
-A Stripe Payment Method Configuration is a collection of payment methods. It is customizable and can be chosen for a specific Customer or Payment Request.
+A **Stripe Payment Method Configuration** is a collection of payment methods. It is customizable and can be chosen for a specific Customer or Payment Request.
 
 Configurations readily available in one’s Stripe account (in stripe.com) can still be added by importing and Configurations created in ERPNext are automatically synced and added to stripe.com.
 
@@ -37,7 +37,7 @@ Configurations readily available in one’s Stripe account (in stripe.com) can s
 ***
 
 ### Auto Repeat with Stripe Plus
-In Auto Repeat, Stripe Plus automates the workflow by sending a Payment Request email instead of the default templated email. The Payment Request can be customized further to use a payment gateway account, similar to manually made requests. The advantage of using Auto Repeat with Stripe Plus is the hands-free accomplishment of (1) generating a recurring Sales Invoice, (2) making a Payment Request, and (3) creating a Payment Entry.
+In **Auto Repeat with Stripe Plus**, Stripe Plus automates the workflow by sending a Payment Request email instead of the default templated email. The Payment Request can be customized further to use a payment gateway account, similar to manually made requests. The advantage of using Auto Repeat with Stripe Plus is the hands-free accomplishment of (1) generating a recurring Sales Invoice, (2) making a Payment Request, and (3) creating a Payment Entry.
 
 To set up an Auto Repeat with Stripe, read [Setting Up Auto Repeat with Stripe Plus](https://github.com/volkswagner/erpusa/wiki/IV.-Other-Setups#setting-up-auto-repeat-with-stripe-plus).
 
@@ -56,7 +56,7 @@ Once the Auto Repeat is initially set up, do the following.
 ### Custom Payment Gateway
 There are a lot of advantages in using a Payment Gateway Account. Apart from allowing customers to pay online, Payment Gateway allows (1) associating a Ledger Account, (2) setting a default communication channel, and (3) configuring an email template to a Payment Gateway Account doc. These added features come in handy in simplifying and standardizing Payment Requests. 
 
-These features can still be used without using the built-in Payment Gateway Platforms through a Custom Payment Gateway. Custom Payment Gateway is a Stripe Plus setup that emulates a standard Payment Gateway Account. It can be used in Payment Requests like a standard Payment Gateway Account without the complications of payment_url and checkout page—only the added features. Below are the chronological instructions to setup a Custom Payment Gateway.
+These features can still be used without using the built-in Payment Gateway Platforms through a **Custom Payment Gateway**. Custom Payment Gateway is a Stripe Plus setup that emulates a standard Payment Gateway Account. It can be used in Payment Requests like a standard Payment Gateway Account without the complications of payment_url and checkout page—only the added features. Below are the chronological instructions to setup a Custom Payment Gateway.
 
 #### I. Setting Up Custom Gateway Settings
 A user-made Gateway Settings is the foundation and the most crucial. This imitates the DocTypes Stripe Settings, Razorpay Settings, etc:
