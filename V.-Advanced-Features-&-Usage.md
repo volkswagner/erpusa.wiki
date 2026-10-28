@@ -13,6 +13,8 @@ When the Stripe account is connected to Stripe Plus' webhook receiver, additiona
   9. Go back to your site and open Stripe Plus Settings. Click the Advanced Features tab.
   10. In the Signing Secret List table, add a row where the Stripe Settings is the account you used and the Signing Secret is the text you copied.
 
+***
+
 ### Email Notifications
 When Email Notifications is enabled, the admin will be notified of the customer payment updates and journal entry errors. The admin mat receive the following notifications:
   1. successful customer payment (realtime)
@@ -22,20 +24,23 @@ When Email Notifications is enabled, the admin will be notified of the customer 
   5. failed journal entry creation
 
 #### Enabling Email Notifications
-
   1. Click the *Turn on email notifications* checkbox.  
   2. Change the ```notification_method``` to *Realtime* to get notified exactly when a payment is made or to *Daily Digest* to get a summarized list of payments based on a schedule.  
   3. Add at least one email address in the ```notification_recipient``` field. For multiple recipients, separate the email addresses with a comma (,).  
   4. For Daily Digest notifications, populate the Notification Schedule table. Add at least one by choosing an hour and minute precision. Add an optional label next to the schedule to replace the time string in the email.
 
+***
+
 ### Logging
-Stripe events are logged through the doctype **Stripe Log**. The data saved in this doctype are `datetime_received`, `event_id`, `event_type` and `event_data`. If the webhook receiver encounters any issue, Stripe Log can help in diagnosing and troubleshooting.
+Stripe events are logged through the doctype **Stripe Log**. The data saved in this doctype are `datetime_received`, `event_id`, `event_type` and `event_data`. If the webhook receiver encounters any issue, Stripe Log can help in diagnosing and troubleshooting. Note: Logging is enabled by default and cannot be disabled.
 
 In addition, Stripe Log is registered as a log-type doctype. So, Stripe Logs can be automatically cleaned up by Frappe's scheduler. To allow automatic cleanup:
   1. Open Log Settings.
   2. Add a row in the table.
   3. Choose Stripe Log and set your frequency (default is 30).
   4. Click **Save**.
+
+***
 
 ### Accounting Automation: Stripe Objects
 Stripe objects sent to the webhook receiver are recorded in the database and saved accordingly:
@@ -73,6 +78,8 @@ If the automation fails to create a Payment Entry, the button **Retry PE** is av
      - The Payment Entry does not exist so it will be created and linked to the doc.
      - The creation failed.
 
+***
+
 ### Accounting Automation: Journal Entry
 Whenever Stripe sends out a Payout object, a counterpart Journal Entry is created. During creation, Stripe Plus checks for the account's minimum balance and then makes its own calculation for the total based on the saved Stripe Transaction in the database. If the Stripe payout and calculation totals match, a Journal Entry will be successfully made. If they don't match, an email will be sent to the admin with varying content depending on the minimum balance amount:
    1. If minimum balance is greater than zero, the amount will be specified in the email.
@@ -89,6 +96,8 @@ Bank Deposits made by Stripe (Payouts) can automatically be accounted for via Jo
       - Paste the copied ID to the ```stripe_payout_account```.
    2. Depending on your preference, check the *Autosubmit journal entry* checkbox to have the Journal Entries submitted upon creation.
 
+***
+
 ### Subscription with Stripe Plus
 Once a Subscription is set up, Stripe Plus creates a counterpart subscription in stripe.com. A successful sync of the subscriptions (depending if enabled in the settings) registers the customer as a portal user. Thereafter, Stripe Plus automates the payment for every invoice created for it. If there are no unpaid Sales Invoices, an Advance Payment will be created instead and will be allocated later on. 
 
@@ -97,6 +106,21 @@ Advance Payments are linked in the Connections tab under Selling. Clicking on th
   - `reference_no`like pi%
   - `payment_entry_reference` is null
   - `party` = [customer]
+
+#### Setting Up Subscription with Stripe Plus
+**Important**: Integrating Stripe Plus to Subscription locks the fields ```generate_invoice_past_due_date```, ```submit_generated_invoice``` and ```generate_invoice_at```. This ensures compatibility and error-free accounting.
+  0. Set up the Subscription.
+  1. Go to the Stripe Plus section.
+  2. Set a friendly_name. *This will override the Subscription ID in emails and in the portal page.*
+  3. Check *Autocharge with Stripe*. This serves as the trigger to create the Subscription in [Stripe.com](http://stripe.com/).
+  4. Choose a Payment Gateway Account.
+  5. Choose a Payment Method Configuration,
+  6. Choose a Contact doc for the User Account Representative.
+  7. Click **Save**.
+
+After saving, the Stripe Subscription will be created in the background and refreshing the page will reveal the Email Status and Payment URL. The Customer will then receive an email to set up a default payment method. To prevent issues with the accounting automation, the email will be sent on the day when the Subscription starts.
+
+When the Customer successfully makes the initial payment, the ERPNext Subscription will finally be synced with Stripe. The Stripe Subscription ID and Status fields will be exposed and an intro message will appear that indicates the current Subscription status.
 
 #### Feature: Subscriptions Portal (for Customers)
 Customers can access, view and modify their subscriptions via the **portal**. In the portal, the customer can change their payment method, request for a plan change, a subscription cancellation or renewal. The payment method change can be immediately done by the customer in the portal but the requests require admin approval.
@@ -128,7 +152,7 @@ If there are Stripe payments that are not accounted for in Advance Payments or u
   3. Tick the transactions you want to account for and click **Allocate Payments**.
   4. Automatically, payments are created and are allocated to unpaid invoices. If there's none, they will be recorded as Advance Payments.
 
-### Auto Repeat and Subscription Stripe Plus
+### Auto Repeat vs. Subscription Stripe Plus
 With Stripe Plus, accounting in both Auto Repeat and Subscription can be streamlined. Each doctype can be uniquely configured to use Stripe and automate generation of Payment Request or Payment Entries.
 
 Auto Repeat is best for billings where the customer prefers to manually approve/pay. Subscription is best used for consistent billing and automatic recurring payments.
