@@ -1,23 +1,3 @@
-### High-Code Tutorials
-If you have a customer with an active Subscription and you would like their saved payment method to appear for their checkout pages, you can do it via ```bench console```. Follow the steps below. **Note: Communicate this to your customer beforehand to avoid issues.**
-
-1. Go to your stripe.com dashboard.
-2. From the sidebar, click *Subscriptions*.
-3. In the list, click the customer's subscription to view the details.
-4. Scan the page for the payment method ID with the format: `pmc_xxxxxxxxxx` (usually found at the right sidebar).
-5. Copy the ID.
-6. Run ```bench --site <your_site> console``` in terminal.
-7. In the console, run these commands:
-   - ```import stripe```
-   - ```doc = frappe.get_doc("Stripe Settings", <stripe_settings_doc_name>)```
-   - ```stripe.api_key = doc.get_password('secret_key')```
-   - ```stripe.PaymentMethod.modify(<payment_method_id>, allow_redisplay='always') ```
-      + This command instructs the payment method to be displayed to the user again because by the default it is hidden.
-8. If the modification is successful, a dict will be displayed in the console; otherwise, an error message.
-
-### Stripe Plus Automation Workflows
-There are two automation workflows that Stripe Plus facilitates—one for customer payments and one for payouts.
-
 ### Customer Payment Workflow
 The Customer Payment workflow starts with a Payment Request (sent to the customer via email). The email has a link where the customer can pay through Stripe. Once the customer completes the payment, Stripe will notify your site in the form of a webhook. This webhook event will then be logged through Stripe Log and will be recorded as a Stripe Transaction doc. If multiple events refer to the same transaction, the Stripe Transaction doc will just be updated instead of being created again. Afterwards, a confirmation email will be sent to the customer whether the transaction concerns a Charge; otherwise, no succeeding action will be done. After the email is sent, a Merchant Payment doc will be made/updated. And if the Charge has the status succeeded, it will proceed to the accounting workflow. 
 
