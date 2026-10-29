@@ -108,14 +108,14 @@ Advance Payments are linked in the Connections tab under Selling. Clicking on th
 
 #### Configuring Subscription with Stripe Plus
 **Important**: Integrating Stripe Plus to Subscription locks the fields ```generate_invoice_past_due_date```, ```submit_generated_invoice``` and ```generate_invoice_at```. This ensures compatibility and error-free accounting.
-  0. Set up the Subscription.
-  1. Go to the Stripe Plus section.
-  2. Set a friendly_name. *This will override the Subscription ID in emails and in the portal page.*
-  3. Check *Autocharge with Stripe*. This serves as the trigger to create the Subscription in [Stripe.com](http://stripe.com/).
-  4. Choose a Payment Gateway Account.
-  5. Choose a Payment Method Configuration,
-  6. Choose a Contact doc for the User Account Representative.
-  7. Click **Save**.
+  1. Set up the Subscription.
+  2. Go to the Stripe Plus section.
+  3. Set a friendly_name. *This will override the Subscription ID in emails and in the portal page.*
+  4. Check *Autocharge with Stripe*. This serves as the trigger to create the Subscription in [Stripe.com](http://stripe.com/).
+  5. Choose a Payment Gateway Account.
+  6. Choose a Payment Method Configuration,
+  7. Choose a Contact doc for the User Account Representative.
+  8. Click **Save**.
 
 After saving, the Stripe Subscription will be created in the background and refreshing the page will reveal the Email Status and Payment URL. The Customer will then receive an email to set up a default payment method. To prevent issues with the accounting automation, the email will be sent on the day when the Subscription starts.
 
