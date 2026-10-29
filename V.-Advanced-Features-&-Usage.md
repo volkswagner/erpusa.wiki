@@ -17,11 +17,10 @@ When the Stripe account is connected to Stripe Plus' webhook receiver, additiona
 
 ### Email Notifications
 When Email Notifications is enabled, the admin will be notified of the customer payment updates and journal entry errors. The admin mat receive the following notifications:
-  1. successful customer payment (realtime)
-  2. successful customer payment (scheduled digest)
-  3. failed accounting automations
-  4. failed customer payment
-  5. failed journal entry creation
+  1. successful customer payment (realtime or scheduled digest)
+  2. failed accounting automations
+  3. failed customer payment
+  4. failed journal entry creation
 
 #### Enabling Email Notifications
   1. Click the *Turn on email notifications* checkbox.  
@@ -103,11 +102,11 @@ Once a Subscription is set up, Stripe Plus creates a counterpart subscription in
 
 Advance Payments are linked in the Connections tab under Selling. Clicking on the hyperlink will redirect to the Payment Entry list with filters:
   - `status` = Submitted
-  - `reference_no`like pi%
+  - `reference_no` like pi%
   - `payment_entry_reference` is null
   - `party` = [customer]
 
-#### Setting Up Subscription with Stripe Plus
+#### Configuring Subscription with Stripe Plus
 **Important**: Integrating Stripe Plus to Subscription locks the fields ```generate_invoice_past_due_date```, ```submit_generated_invoice``` and ```generate_invoice_at```. This ensures compatibility and error-free accounting.
   0. Set up the Subscription.
   1. Go to the Stripe Plus section.
@@ -140,7 +139,7 @@ To apply an Update Request, click the Tools dropdown and select **Apply Update R
 
 In addition, a prompt will appear where the admin can add approval notes before the update is applied.
 
-To set up a Subscription with Stripe, see [Setting Up Subscription with Stripe Plus](https://github.com/volkswagner/erpusa/wiki/IV.-Other-Setups#setting-up-subscription-with-stripe-plus).
+To set up a Subscription with Stripe, see [Configuring Subscription with Stripe Plus](https://github.com/volkswagner/erpusa/wiki/IV.-Other-Setups#setting-up-subscription-with-stripe-plus).
 
 #### Feature: Redisplay Payment Method
 The subscription payment method of a customer can be reused for single payment checkout through **Redisplay Payment Method**. By default the payment details entered for the subscription auto-charging is hidden. Clicking the button allows it to be visible and reusable in all future checkouts without the need for re-entering the details. To use the feature, click the Tools dropdown and select **Redisplay Payment Method**.
@@ -156,7 +155,3 @@ If there are Stripe payments that are not accounted for in Advance Payments or u
 With Stripe Plus, accounting in both Auto Repeat and Subscription can be streamlined. Each doctype can be uniquely configured to use Stripe and automate generation of Payment Request or Payment Entries.
 
 Auto Repeat is best for billings where the customer prefers to manually approve/pay. Subscription is best used for consistent billing and automatic recurring payments.
-
-
-
-
