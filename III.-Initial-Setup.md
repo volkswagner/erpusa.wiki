@@ -1,6 +1,6 @@
 Once all the necessary apps are installed, certain DocTypes must be created to make Stripe Plus Settings work. Instructions on how to create them are shown below.
 
-## Setting Up Stripe Settings
+## Configuring Stripe Settings
 
 The Stripe Settings is required for Frappe to connect with a Stripe account. To set one up, do the following:
 
@@ -13,7 +13,7 @@ The Stripe Settings is required for Frappe to connect with a Stripe account. To 
 7. Repeat steps 5 and 6 for the *Secret Key*.  
 8. Click **Save**.
 
-## Setting Up Payment Gateway
+## Configuring Payment Gateway
 
 ERPNEXT simulates online payment from customers through the Payments app. There are various payment gateways offered and Stripe is one of them. To create one, do the following:
 
@@ -22,7 +22,7 @@ ERPNEXT simulates online payment from customers through the Payments app. There 
 3. In the form, name the gateway. Select *Stripe Settings* in the ```gateway_settings``` field. Select the Stripe Settings doc you created in the ```gateway_controller``` field.
 4. Click **Save**.
 
-## Setting Up Payment Gateway Account
+## Configuring Payment Gateway Account
 
 The Payment Gateway Account is used for accounting in ERPNEXT. In Stripe Plus, it is used to determine the Stripe account used in Payment Requests.
 
