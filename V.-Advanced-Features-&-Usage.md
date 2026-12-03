@@ -98,7 +98,11 @@ Bank Deposits made by Stripe (Payouts) can automatically be accounted for via Jo
 ***
 
 ### Subscription with Stripe Plus
-Once a Subscription is set up, Stripe Plus creates a counterpart subscription in stripe.com. A successful sync of the subscriptions (depending if enabled in the settings) registers the customer as a portal user. Thereafter, Stripe Plus automates the payment for every invoice created for it. If there are no unpaid Sales Invoices, an Advance Payment will be created instead and will be allocated later on. 
+A Subscription can be autocharged via Stripe Subscription or Setup Intent. Both methods requires the customer to set up a payment method but the way the payments are applied to Sales Invoices are different.
+
+In Subscription method, Stripe Plus creates a counterpart subscription in stripe.com. A successful sync of the subscriptions (depending if enabled in the settings) registers the customer as a portal user. Thereafter, Stripe Plus automates the payment for every invoice created for it. If there are no unpaid Sales Invoices, an Advance Payment will be created instead and will be allocated later on. 
+
+In Setup Intent, Stripe Plus creates an off-session charge after the creation of the current period's Sales Invoice.
 
 Advance Payments are linked in the Connections tab under Selling. Clicking on the hyperlink will redirect to the Payment Entry list with filters:
   - `status` = Submitted
@@ -112,10 +116,12 @@ Advance Payments are linked in the Connections tab under Selling. Clicking on th
   2. Go to the Stripe Plus section.
   3. Set a friendly_name. *This will override the Subscription ID in emails and in the portal page.*
   4. Check *Autocharge with Stripe*. This serves as the trigger to create the Subscription in [Stripe.com](http://stripe.com/).
-  5. Choose a Payment Gateway Account.
-  6. Choose a Payment Method Configuration,
-  7. Choose a Contact doc for the User Account Representative.
-  8. Click **Save**.
+  5. Choose between *Subscription* and *Setup Intent* for the *Autocharge Method*.
+  6. Choose a *Payment Method*. Note: Selecting one automatically populates both the Payment Method and Payment Gateway Account fields if they are linked.
+  7. Choose a *Payment Gateway Account*.
+  8. Choose a *Payment Method Configuration*,
+  9. Choose a Contact doc for the *User Account Representative*. Note: The Contact doc by default is autopopulated by the Customer's default Contact.
+  10. Click **Save**.
 
 After saving, the Stripe Subscription will be created in the background and refreshing the page will reveal the Email Status and Payment URL. The Customer will then receive an email to set up a default payment method. To prevent issues with the accounting automation, the email will be sent on the day when the Subscription starts.
 
@@ -150,6 +156,18 @@ If there are Stripe payments that are not accounted for in Advance Payments or u
   2. A pop-up will appear with a table of Stripe Transactions.
   3. Tick the transactions you want to account for and click **Allocate Payments**.
   4. Automatically, payments are created and are allocated to unpaid invoices. If there's none, they will be recorded as Advance Payments.
+
+#### Feature: Migrate to Setup Intent
+An ERPNext Subscription autocharged with Stripe Subscription can be changed to Setup Intent via **Migrate to Setup Intent**. The migration obtains the customer and the payment method information, and transfers it to a new Setup Intent. The Setup Intent will then be bound to the ERPNext Subscription while the Stripe Subscription will be cancelled.
+
+There are two prerequisites to ensure that no complications will be encountered after the migration. The Subscription must not have:
+  1. unpaid Sales Invoices; and
+  2. unallocated Advance Payments
+
+To use the feature:
+  1. Click the Tools dropdown and select **Migrate to Setup Intent**.
+  2. The screen will freeze will migration is undergoing.
+  3. If the migration is successful, a pop up will appear.
 
 ### Auto Repeat vs. Subscription Stripe Plus
 With Stripe Plus, accounting in both Auto Repeat and Subscription can be streamlined. Each doctype can be uniquely configured to use Stripe and automate generation of Payment Request or Payment Entries.
