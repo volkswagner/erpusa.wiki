@@ -16,7 +16,7 @@ When the Stripe account is connected to Stripe Plus' webhook receiver, additiona
 ***
 
 ### Email Notifications
-When Email Notifications is enabled, the admin will be notified of the customer payment updates and journal entry errors. The admin mat receive the following notifications:
+When Email Notifications is enabled, the admin will be notified of the customer payment updates and journal entry errors. The admin may receive the following notifications:
   1. successful customer payment (realtime or scheduled digest)
   2. failed accounting automations
   3. failed customer payment
